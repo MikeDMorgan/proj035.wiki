@@ -53,7 +53,7 @@ Input::
 
 The purpose of this is to generate an _in silico_ spike in counts table that can be used to assess the power of the experiment to detect differentially expressed features.  Annotations (rows) are iteratively shuffled within experimental groups (preserving variance structure), retaining suffled rows that show a log fold or absolute difference between conditions.  This process is repeated until bins over a given range are filled.
 
-This uses the `CGAT` Python script _counts2counts.py`.  The script parameters can be defined in the pipeline config file (pipeline.ini).
+This uses the `CGAT` Python script _counts2counts.py_.  The script parameters can be defined in the pipeline config file (pipeline.ini).
 
 To execute this task, and load into the sqlite database, use `make loadSpikeIn`.
 
