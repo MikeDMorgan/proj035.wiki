@@ -46,7 +46,7 @@ Differential expression testing will be carried out for each input counts table 
 
 To perform the differential expression testing, and generate the relevant MA-plots, sample clustering (hierarchical) and PCA plots (first 2 PCs), use the `make loadDiffGenes` command.  This will also load the differential expression table(s) into the sqlite database.
 
-### _In silico_ spike in generation
+### _In silico_ spike in generation & testing
 Input::
 * counts table
 * experimental design
